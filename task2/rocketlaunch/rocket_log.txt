@@ -1,0 +1,32 @@
+[2025-10-02T05:22:08.198993900] [INFO] State changed to: Pre-Launch
+[2025-10-02T05:22:24.642013200] [INFO] Pre-launch checks complete. All systems Go!
+[2025-10-02T05:22:24.642013200] [INFO] Pre-launch checks executed successfully.
+[2025-10-02T05:22:32.660524] [INFO] State changed to: Stage 1
+[2025-10-02T05:22:32.663524900] [INFO] Stage 1 | Fuel: 98.0% | Altitude: 10.0 km | Speed: 1000.0 km/h
+[2025-10-02T05:22:32.664527600] [INFO] Stage 1 tick processed
+[2025-10-02T05:22:32.666525] [INFO] Stage 1 | Fuel: 96.0% | Altitude: 20.0 km | Speed: 2000.0 km/h
+[2025-10-02T05:22:32.667520600] [INFO] Stage 1 tick processed
+[2025-10-02T05:22:32.669513800] [INFO] Stage 1 | Fuel: 94.0% | Altitude: 30.0 km | Speed: 3000.0 km/h
+[2025-10-02T05:22:32.671517200] [INFO] Stage 1 tick processed
+[2025-10-02T05:22:32.672517200] [INFO] Stage 1 | Fuel: 92.0% | Altitude: 40.0 km | Speed: 4000.0 km/h
+[2025-10-02T05:22:32.673515700] [INFO] Stage 1 tick processed
+[2025-10-02T05:22:32.674514500] [INFO] Stage 1 | Fuel: 90.0% | Altitude: 50.0 km | Speed: 5000.0 km/h
+[2025-10-02T05:22:32.675515600] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:16.026759300] [INFO] [ERROR] Invalid number format for fast_forward.
+[2025-10-02T05:23:16.027754900] [ERROR] Invalid number format for fast_forward.
+[2025-10-02T05:23:29.724219100] [INFO] Stage 1 | Fuel: 88.0% | Altitude: 60.0 km | Speed: 6000.0 km/h
+[2025-10-02T05:23:29.725216200] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:29.727247700] [INFO] Stage 1 | Fuel: 86.0% | Altitude: 70.0 km | Speed: 7000.0 km/h
+[2025-10-02T05:23:29.729221200] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:29.730219600] [INFO] Stage 1 | Fuel: 84.0% | Altitude: 80.0 km | Speed: 8000.0 km/h
+[2025-10-02T05:23:29.731220200] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:29.733217200] [INFO] Stage 1 | Fuel: 82.0% | Altitude: 90.0 km | Speed: 9000.0 km/h
+[2025-10-02T05:23:29.733217200] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:29.735226500] [INFO] Stage 1 | Fuel: 80.0% | Altitude: 100.0 km | Speed: 10000.0 km/h
+[2025-10-02T05:23:29.736226] [INFO] Stage 1 tick processed
+[2025-10-02T05:23:29.737212800] [INFO] Stage 1 complete. Entering Stage 2.
+[2025-10-02T05:23:29.738214400] [INFO] Transitioning from Stage 1 to Stage 2
+[2025-10-02T05:23:29.740212800] [INFO] State changed to: Stage 2
+[2025-10-02T11:24:08.389731900] [INFO] State changed to: Pre-Launch
+[2025-10-02T11:24:19.619554500] [INFO] Pre-launch checks complete. All systems Go!
+[2025-10-02T11:24:19.623552900] [INFO] Pre-launch checks executed successfully.
